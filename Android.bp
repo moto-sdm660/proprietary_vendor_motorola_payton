@@ -911,6 +911,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libS5k2l7Pdaf.so",
             ],
             shared_libs: [
+                "libcamera_pdaf_shim",
                 "liblog",
                 "libutils",
                 "libcutils",
